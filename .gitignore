@@ -1,0 +1,4 @@
+*.o
+iso/
+__pycache__/
+*.pyc
